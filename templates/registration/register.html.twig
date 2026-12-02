@@ -1,0 +1,14 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'security.inscription.titre'|trans }}{% endblock %}
+
+{% block body %}
+    <h1>{{ 'security.inscription.titre'|trans }}</h1>
+
+    {{ form_start(form) }}
+        {{ form_widget(form) }}
+        <button type="submit">{{ 'security.inscription.bouton'|trans }}</button>
+    {{ form_end(form) }}
+
+    <p><a href="{{ path('app_login') }}">{{ 'security.inscription.deja_un_compte'|trans }}</a></p>
+{% endblock %}

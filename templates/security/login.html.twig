@@ -1,0 +1,27 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'security.connexion.titre'|trans }}{% endblock %}
+
+{% block body %}
+    <h1>{{ 'security.connexion.titre'|trans }}</h1>
+
+    {% if error %}
+        <p class="flash flash-error">{{ error.messageKey|trans(error.messageData, 'security') }}</p>
+    {% endif %}
+
+    <form method="post" action="{{ path('app_login') }}">
+        <div class="form-row">
+            <label for="username">{{ 'form.utilisateur.email'|trans }}</label>
+            <input type="email" value="{{ last_username }}" name="_username" id="username" autocomplete="email" required autofocus>
+        </div>
+        <div class="form-row">
+            <label for="password">{{ 'form.utilisateur.mot_de_passe'|trans }}</label>
+            <input type="password" name="_password" id="password" autocomplete="current-password" required>
+        </div>
+        <input type="hidden" name="_csrf_token" data-controller="csrf-protection" value="{{ csrf_token('authenticate') }}">
+
+        <button type="submit">{{ 'security.connexion.bouton'|trans }}</button>
+    </form>
+
+    <p><a href="{{ path('app_register') }}">{{ 'security.connexion.pas_de_compte'|trans }}</a></p>
+{% endblock %}

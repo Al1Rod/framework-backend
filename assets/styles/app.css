@@ -1,3 +1,12 @@
-body {
-    background-color: skyblue;
-}
+/* Style minimal du site */
+body { font-family: sans-serif; max-width: 960px; margin: 0 auto; padding: 0 16px; }
+nav a { margin-right: 8px; }
+
+.flash { padding: 8px; }
+.flash-success { background: #d4edda; }
+.flash-error { background: #f8d7da; }
+
+.form-row { margin-bottom: 12px; }
+.form-row label { display: block; font-weight: bold; }
+.form-erreurs { color: #b00020; margin: 4px 0; padding-left: 18px; }
+.form-row-erreur input, .form-row-erreur select, .form-row-erreur textarea { border-color: #b00020; }

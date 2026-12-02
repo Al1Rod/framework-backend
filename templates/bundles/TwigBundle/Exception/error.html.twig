@@ -1,0 +1,9 @@
+{# Page d'erreur par défaut pour les autres codes #}
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'erreur.autre.titre'|trans }}{% endblock %}
+
+{% block body %}
+    <h1>{{ 'erreur.autre.titre'|trans }} ({{ status_code }})</h1>
+    <p><a href="{{ path('app_home') }}">{{ 'erreur.retour_accueil'|trans }}</a></p>
+{% endblock %}

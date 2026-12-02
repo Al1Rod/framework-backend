@@ -1,0 +1,4 @@
+# Messages d'erreur personnalisés des formulaires (les messages par défaut de Symfony sont déjà traduits)
+form:
+    utilisateur:
+        mots_de_passe_differents: 'Les deux mots de passe ne correspondent pas.'

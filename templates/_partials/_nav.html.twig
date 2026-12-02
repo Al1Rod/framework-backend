@@ -1,0 +1,38 @@
+{# Menu principal : les liens affichés dépendent du rôle de l'internaute #}
+<nav>
+    <a href="{{ path('app_home') }}">{{ 'nav.accueil'|trans }}</a>
+
+    {% if is_granted('ROLE_USER') %}
+        {# Liens utilisateur connecté #}
+    {% endif %}
+
+    {% if is_granted('ROLE_ADMIN') %}
+        {# Liens administration #}
+    {% endif %}
+
+    {% if is_granted('ROLE_SUPER_ADMIN') %}
+        {# Liens super administration #}
+    {% endif %}
+
+    |
+    {% if app.user %}
+        {{ 'nav.bonjour'|trans({'prenom': app.user.prenom}) }}
+        <a href="{{ path('app_logout') }}">{{ 'nav.deconnexion'|trans }}</a>
+    {% else %}
+        <a href="{{ path('app_login') }}">{{ 'nav.connexion'|trans }}</a>
+        <a href="{{ path('app_register') }}">{{ 'nav.inscription'|trans }}</a>
+    {% endif %}
+
+    |
+    {# Changement de langue : même page, autre _locale #}
+    {% set route = app.request.attributes.get('_route') %}
+    {% set params = app.request.attributes.get('_route_params')|default({}) %}
+    {% for locale in ['fr', 'en'] %}
+        {% if route %}
+            <a href="{{ path(route, params|merge({'_locale': locale})) }}">{{ locale|upper }}</a>
+        {% else %}
+            <a href="{{ path('app_home', {'_locale': locale}) }}">{{ locale|upper }}</a>
+        {% endif %}
+    {% endfor %}
+</nav>
+<hr>

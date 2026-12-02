@@ -1,0 +1,49 @@
+# Textes du site en français (format ICU : variables entre {accolades})
+
+site:
+    nom: 'Billetterie Sport'
+
+nav:
+    accueil: 'Accueil'
+    connexion: 'Connexion'
+    inscription: 'Inscription'
+    deconnexion: 'Déconnexion'
+    bonjour: 'Bonjour {prenom}'
+
+home:
+    titre: 'Événements à venir'
+
+security:
+    connexion:
+        titre: 'Connexion'
+        bouton: 'Se connecter'
+        pas_de_compte: 'Pas encore de compte ? Inscrivez-vous'
+    inscription:
+        titre: 'Inscription'
+        bouton: "S'inscrire"
+        deja_un_compte: 'Déjà un compte ? Connectez-vous'
+
+form:
+    utilisateur:
+        nom: 'Nom'
+        prenom: 'Prénom'
+        email: 'Email'
+        mot_de_passe: 'Mot de passe'
+        mot_de_passe_confirmation: 'Confirmation du mot de passe'
+
+flash:
+    inscription_ok: 'Votre compte a bien été créé, vous êtes connecté.'
+
+erreur:
+    retour_accueil: "Retour à l'accueil"
+    '403':
+        titre: 'Accès refusé'
+        message: "Vous n'avez pas les droits pour accéder à cette page."
+    '404':
+        titre: 'Page introuvable'
+        message: "La page que vous cherchez n'existe pas ou a été supprimée."
+    '500':
+        titre: 'Erreur du serveur'
+        message: 'Une erreur est survenue, veuillez réessayer plus tard.'
+    autre:
+        titre: 'Une erreur est survenue'

@@ -1,0 +1,49 @@
+# Site texts in English (ICU format: variables in {braces})
+
+site:
+    nom: 'Sport Tickets'
+
+nav:
+    accueil: 'Home'
+    connexion: 'Log in'
+    inscription: 'Sign up'
+    deconnexion: 'Log out'
+    bonjour: 'Hello {prenom}'
+
+home:
+    titre: 'Upcoming events'
+
+security:
+    connexion:
+        titre: 'Log in'
+        bouton: 'Log in'
+        pas_de_compte: 'No account yet? Sign up'
+    inscription:
+        titre: 'Sign up'
+        bouton: 'Sign up'
+        deja_un_compte: 'Already have an account? Log in'
+
+form:
+    utilisateur:
+        nom: 'Last name'
+        prenom: 'First name'
+        email: 'Email'
+        mot_de_passe: 'Password'
+        mot_de_passe_confirmation: 'Confirm password'
+
+flash:
+    inscription_ok: 'Your account has been created, you are now logged in.'
+
+erreur:
+    retour_accueil: 'Back to home page'
+    '403':
+        titre: 'Access denied'
+        message: 'You are not allowed to access this page.'
+    '404':
+        titre: 'Page not found'
+        message: 'The page you are looking for does not exist or has been removed.'
+    '500':
+        titre: 'Server error'
+        message: 'An error occurred, please try again later.'
+    autre:
+        titre: 'An error occurred'

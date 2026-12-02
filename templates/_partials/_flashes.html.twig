@@ -1,0 +1,6 @@
+{# Messages flash : le message stocké est une clé de traduction #}
+{% for type, messages in app.flashes %}
+    {% for message in messages %}
+        <p class="flash flash-{{ type }}">{{ message|trans }}</p>
+    {% endfor %}
+{% endfor %}

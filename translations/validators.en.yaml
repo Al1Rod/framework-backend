@@ -1,0 +1,4 @@
+# Custom form error messages (Symfony default messages are already translated)
+form:
+    utilisateur:
+        mots_de_passe_differents: 'The two passwords do not match.'

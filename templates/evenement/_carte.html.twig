@@ -1,0 +1,16 @@
+{# Evenement carte #}
+<article class="carte">
+    {# Affiche #}
+    {% if evenement.affiche is not empty %}
+        <img src="{{ asset('uploads/affiches/' ~ evenement.affiche) }}" alt="{{ evenement.titre }}" width="200">
+    {% endif %}
+
+    <h2>{{ evenement.titre }}</h2>
+    <p>
+        {{ 'evenement.date'|trans }} : {{ evenement.dateEvenement|date('d/m/Y H:i') }}<br>
+        {{ 'evenement.lieu'|trans }} : {{ evenement.lieu }}<br>
+        {{ 'evenement.prix'|trans }} : {{ evenement.prix }} €<br>
+        {{ 'evenement.categorie'|trans }} : {{ evenement.categorie.nom }}
+    </p>
+</article>
+<hr>

@@ -47,3 +47,16 @@ erreur:
         message: 'Une erreur est survenue, veuillez réessayer plus tard.'
     autre:
         titre: 'Une erreur est survenue'
+
+# --- Partie B ---
+
+evenement:
+    aucun: 'Aucun événement à venir.'
+    date: 'Date'
+    lieu: 'Lieu'
+    prix: 'Prix'
+    categorie: 'Catégorie'
+
+filtre:
+    titre: 'Catégorie'
+    toutes: 'Toutes'

@@ -47,3 +47,16 @@ erreur:
         message: 'An error occurred, please try again later.'
     autre:
         titre: 'An error occurred'
+
+# --- Partie B ---
+
+evenement:
+    aucun: 'No upcoming events.'
+    date: 'Date'
+    lieu: 'Venue'
+    prix: 'Price'
+    categorie: 'Category'
+
+filtre:
+    titre: 'Category'
+    toutes: 'All'

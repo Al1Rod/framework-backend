@@ -209,4 +209,23 @@ class Evenement
 
         return $this;
     }
+
+    // Places restantes : total - places des reservations actives
+    public function getPlacesRestantes(): int
+    {
+        $placesReservees = 0;
+        foreach ($this->reservations as $reservation) {
+            if ($reservation->isEtat()) {
+                $placesReservees += $reservation->getNbPlaces();
+            }
+        }
+
+        return $this->nbPlaces - $placesReservees;
+    }
+
+    // Evenement passe
+    public function isPasse(): bool
+    {
+        return $this->dateEvenement < new \DateTimeImmutable();
+    }
 }

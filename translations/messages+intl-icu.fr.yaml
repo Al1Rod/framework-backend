@@ -56,6 +56,11 @@ evenement:
     lieu: 'Lieu'
     prix: 'Prix'
     categorie: 'Catégorie'
+    retour: 'Retour aux événements'
+    passe: 'Cet événement est terminé.'
+    places_restantes: '{places, plural, =0 {Complet : aucune place restante} one {# place restante} other {# places restantes}}'
+    modifier: 'Modifier'
+    supprimer: 'Supprimer'
 
 filtre:
     titre: 'Catégorie'

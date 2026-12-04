@@ -56,6 +56,11 @@ evenement:
     lieu: 'Venue'
     prix: 'Price'
     categorie: 'Category'
+    retour: 'Back to events'
+    passe: 'This event is over.'
+    places_restantes: '{places, plural, =0 {Sold out: no seats left} one {# seat left} other {# seats left}}'
+    modifier: 'Edit'
+    supprimer: 'Delete'
 
 filtre:
     titre: 'Category'

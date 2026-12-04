@@ -5,7 +5,7 @@
         <img src="{{ asset('uploads/affiches/' ~ evenement.affiche) }}" alt="{{ evenement.titre }}" width="200">
     {% endif %}
 
-    <h2>{{ evenement.titre }}</h2>
+    <h2><a href="{{ path('app_evenement_show', {id: evenement.id}) }}">{{ evenement.titre }}</a></h2>
     <p>
         {{ 'evenement.date'|trans }} : {{ evenement.dateEvenement|date('d/m/Y H:i') }}<br>
         {{ 'evenement.lieu'|trans }} : {{ evenement.lieu }}<br>

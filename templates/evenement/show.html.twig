@@ -25,6 +25,18 @@
         <p><strong>{{ 'evenement.passe'|trans }}</strong></p>
     {% else %}
         <p><strong>{{ 'evenement.places_restantes'|trans({'places': evenement.placesRestantes}) }}</strong></p>
+
+        {# Reservation formulaire : connecte + places disponibles #}
+        {% if evenement.placesRestantes > 0 %}
+            {% if app.user %}
+                <h2>{{ 'reservation.reserver'|trans }}</h2>
+                {{ form_start(form, {'action': path('app_reservation_new', {id: evenement.id})}) }}
+                    {{ form_widget(form) }}
+                {{ form_end(form) }}
+            {% else %}
+                <p><a href="{{ path('app_login') }}">{{ 'reservation.connexion_requise'|trans }}</a></p>
+            {% endif %}
+        {% endif %}
     {% endif %}
 
     {# Actions admin : a activer quand les routes admin existeront

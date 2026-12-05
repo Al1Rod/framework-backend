@@ -65,3 +65,27 @@ evenement:
 filtre:
     titre: 'Catégorie'
     toutes: 'Toutes'
+
+reservation:
+    titre: 'Mes réservations'
+    reserver: 'Réserver'
+    connexion_requise: 'Connectez-vous pour réserver'
+    evenement: 'Événement'
+    places: 'Places'
+    montant: 'Montant'
+    date: 'Réservée le'
+    etat: 'État'
+    active: 'Active'
+    annulee: 'Annulée'
+    annuler: 'Annuler'
+    aucune: 'Vous n’avez aucune réservation.'
+
+# Cles form et flash a plat : les blocs form et flash existent deja plus haut
+'form.reservation.nb_places': 'Nombre de places'
+'form.reservation.reserver': 'Réserver'
+'flash.reservation_ok': 'Votre réservation est enregistrée.'
+'flash.reservation_passe': 'Cet événement est terminé, impossible de réserver.'
+'flash.reservation_places': 'Pas assez de places restantes pour cette réservation.'
+'flash.reservation_annulee': 'Votre réservation a été annulée.'
+'flash.reservation_annulation_impossible': 'Cette réservation ne peut plus être annulée.'
+'flash.reservation_csrf': 'Jeton de sécurité invalide, veuillez réessayer.'

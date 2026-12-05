@@ -65,3 +65,27 @@ evenement:
 filtre:
     titre: 'Category'
     toutes: 'All'
+
+reservation:
+    titre: 'My bookings'
+    reserver: 'Book'
+    connexion_requise: 'Log in to book'
+    evenement: 'Event'
+    places: 'Seats'
+    montant: 'Amount'
+    date: 'Booked on'
+    etat: 'Status'
+    active: 'Active'
+    annulee: 'Cancelled'
+    annuler: 'Cancel'
+    aucune: 'You have no bookings.'
+
+# Flat form and flash keys: the form and flash blocks already exist above
+'form.reservation.nb_places': 'Number of seats'
+'form.reservation.reserver': 'Book'
+'flash.reservation_ok': 'Your booking has been saved.'
+'flash.reservation_passe': 'This event is over, booking is not possible.'
+'flash.reservation_places': 'Not enough seats left for this booking.'
+'flash.reservation_annulee': 'Your booking has been cancelled.'
+'flash.reservation_annulation_impossible': 'This booking can no longer be cancelled.'
+'flash.reservation_csrf': 'Invalid security token, please try again.'

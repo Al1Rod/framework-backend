@@ -7,6 +7,9 @@ use App\Form\EvenementType;
 use App\Repository\EvenementRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
+use Symfony\Component\Form\FormInterface;
+use Symfony\Component\HttpFoundation\File\Exception\FileException;
+use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
@@ -35,6 +38,7 @@ final class EvenementController extends AbstractController
         $form->handleRequest($request);
 
         if ($form->isSubmitted() && $form->isValid()) {
+            $this->uploadAffiche($form, $evenement);
             $em->persist($evenement);
             $em->flush();
 
@@ -59,6 +63,14 @@ final class EvenementController extends AbstractController
         $form->handleRequest($request);
 
         if ($form->isSubmitted() && $form->isValid()) {
+            // Nouvelle affiche envoyee : l'ancien fichier est supprime
+            $ancienneAffiche = $evenement->getAffiche();
+            if ($this->uploadAffiche($form, $evenement) && $ancienneAffiche) {
+                $ancienChemin = $this->getParameter('affiches_directory') . '/' . $ancienneAffiche;
+                if (file_exists($ancienChemin)) {
+                    unlink($ancienChemin);
+                }
+            }
             $em->flush();
 
             $this->addFlash('success', 'flash.evenement_modifie');
@@ -89,5 +101,26 @@ final class EvenementController extends AbstractController
 
         $this->addFlash('success', 'flash.evenement_supprime');
         return $this->redirectToRoute('app_admin_evenement_index');
+    }
+
+    // Enregistre l'affiche envoyee sous un nom unique ; renvoie true si un fichier a ete enregistre
+    private function uploadAffiche(FormInterface $form, Evenement $evenement): bool
+    {
+        /** @var UploadedFile|null $file */
+        $file = $form->get('affiche')->getData();
+        if (!$file) {
+            return false;
+        }
+
+        $nom = uniqid() . '.' . $file->guessExtension();
+        try {
+            $file->move($this->getParameter('affiches_directory'), $nom);
+        } catch (FileException) {
+            $this->addFlash('error', 'flash.evenement_upload_erreur');
+            return false;
+        }
+
+        $evenement->setAffiche($nom);
+        return true;
     }
 }

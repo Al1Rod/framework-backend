@@ -5,6 +5,12 @@
 {% block body %}
     <h1>{{ 'admin.evenement.modifier'|trans }}</h1>
 
+    {# Affiche actuelle, remplacee si un nouveau fichier est envoye #}
+    {% if evenement.affiche is not empty %}
+        <p>{{ 'admin.evenement.affiche_actuelle'|trans }} :</p>
+        <img src="{{ asset('uploads/affiches/' ~ evenement.affiche) }}" alt="{{ evenement.titre }}" width="200">
+    {% endif %}
+
     {{ form(form) }}
 
     {{ include('admin/evenement/_delete_form.html.twig') }}

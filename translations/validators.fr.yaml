@@ -2,3 +2,7 @@
 form:
     utilisateur:
         mots_de_passe_differents: 'Les deux mots de passe ne correspondent pas.'
+
+# --- Partie C ---
+# Cle a plat : le bloc form existe deja plus haut
+'form.evenement.affiche_invalide': "L'affiche doit être une image JPEG, PNG ou WebP."

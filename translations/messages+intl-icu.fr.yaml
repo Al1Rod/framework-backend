@@ -124,6 +124,7 @@ admin:
         modifier: "Modifier l'événement"
         places: 'Places restantes / total'
         aucun: 'Aucun événement.'
+        affiche_actuelle: 'Affiche actuelle'
 
 # Cles form, flash et nav a plat : ces blocs existent deja plus haut
 'nav.admin_categories': 'Catégories'
@@ -150,3 +151,5 @@ admin:
 'flash.evenement_supprime': "L'événement a été supprimé."
 'flash.evenement_erreur': 'Le formulaire contient des erreurs.'
 'flash.evenement_csrf': 'Jeton de sécurité invalide, veuillez réessayer.'
+'form.evenement.affiche': 'Affiche (JPEG, PNG ou WebP, 2 Mo max)'
+'flash.evenement_upload_erreur': "L'affiche n'a pas pu être enregistrée."

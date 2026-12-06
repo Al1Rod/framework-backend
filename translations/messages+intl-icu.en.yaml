@@ -124,6 +124,7 @@ admin:
         modifier: 'Edit event'
         places: 'Seats left / total'
         aucun: 'No event.'
+        affiche_actuelle: 'Current poster'
 
 # Flat form, flash and nav keys: these blocks already exist above
 'nav.admin_categories': 'Categories'
@@ -150,3 +151,5 @@ admin:
 'flash.evenement_supprime': 'The event has been deleted.'
 'flash.evenement_erreur': 'The form contains errors.'
 'flash.evenement_csrf': 'Invalid security token, please try again.'
+'form.evenement.affiche': 'Poster (JPEG, PNG or WebP, 2 MB max)'
+'flash.evenement_upload_erreur': 'The poster could not be saved.'

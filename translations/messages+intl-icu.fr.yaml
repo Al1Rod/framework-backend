@@ -153,3 +153,20 @@ admin:
 'flash.evenement_csrf': 'Jeton de sécurité invalide, veuillez réessayer.'
 'form.evenement.affiche': 'Affiche (JPEG, PNG ou WebP, 2 Mo max)'
 'flash.evenement_upload_erreur': "L'affiche n'a pas pu être enregistrée."
+'nav.super_admin_complets': 'Événements complets'
+'nav.super_admin_inscrits': "Inscrits aujourd'hui"
+
+super_admin:
+    utilisateur: 'Utilisateur'
+    voir_reservations: 'Voir les réservations'
+    complets:
+        titre: 'Événements complets'
+        aucun: "Aucun événement n'est complet."
+    reservations:
+        titre: 'Réservations : {titre}'
+        sur: 'sur {total}'
+        aucune: 'Aucune réservation pour cet événement.'
+    inscrits:
+        titre: "Inscrits aujourd'hui"
+        heure: "Heure d'inscription"
+        aucun: "Personne ne s'est inscrit aujourd'hui."

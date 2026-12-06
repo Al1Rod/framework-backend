@@ -153,3 +153,20 @@ admin:
 'flash.evenement_csrf': 'Invalid security token, please try again.'
 'form.evenement.affiche': 'Poster (JPEG, PNG or WebP, 2 MB max)'
 'flash.evenement_upload_erreur': 'The poster could not be saved.'
+'nav.super_admin_complets': 'Sold-out events'
+'nav.super_admin_inscrits': 'Registered today'
+
+super_admin:
+    utilisateur: 'User'
+    voir_reservations: 'View bookings'
+    complets:
+        titre: 'Sold-out events'
+        aucun: 'No event is sold out.'
+    reservations:
+        titre: 'Bookings: {titre}'
+        sur: 'out of {total}'
+        aucune: 'No booking for this event.'
+    inscrits:
+        titre: 'Registered today'
+        heure: 'Registration time'
+        aucun: 'Nobody registered today.'

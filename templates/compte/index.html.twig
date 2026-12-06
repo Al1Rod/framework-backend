@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'compte.titre'|trans }}{% endblock %}
+
+{% block body %}
+    <h1>{{ 'compte.titre'|trans }}</h1>
+
+    {# Compte formulaire #}
+    {{ form(form) }}
+
+    {# Lien reservations #}
+    <p><a href="{{ path('app_reservation_index') }}">{{ 'reservation.titre'|trans }}</a></p>
+{% endblock %}

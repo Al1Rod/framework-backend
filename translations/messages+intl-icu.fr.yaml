@@ -89,3 +89,15 @@ reservation:
 'flash.reservation_annulee': 'Votre réservation a été annulée.'
 'flash.reservation_annulation_impossible': 'Cette réservation ne peut plus être annulée.'
 'flash.reservation_csrf': 'Jeton de sécurité invalide, veuillez réessayer.'
+
+compte:
+    titre: 'Mon compte'
+
+'nav.mes_reservations': 'Mes réservations'
+'nav.mon_compte': 'Mon compte'
+'form.compte.nom': 'Nom'
+'form.compte.prenom': 'Prénom'
+'form.compte.email': 'Email'
+'form.compte.enregistrer': 'Enregistrer'
+'flash.compte_ok': 'Vos informations ont été mises à jour.'
+'flash.compte_erreur': 'Le formulaire contient des erreurs.'

@@ -89,3 +89,15 @@ reservation:
 'flash.reservation_annulee': 'Your booking has been cancelled.'
 'flash.reservation_annulation_impossible': 'This booking can no longer be cancelled.'
 'flash.reservation_csrf': 'Invalid security token, please try again.'
+
+compte:
+    titre: 'My account'
+
+'nav.mes_reservations': 'My bookings'
+'nav.mon_compte': 'My account'
+'form.compte.nom': 'Last name'
+'form.compte.prenom': 'First name'
+'form.compte.email': 'Email'
+'form.compte.enregistrer': 'Save'
+'flash.compte_ok': 'Your details have been updated.'
+'flash.compte_erreur': 'The form contains errors.'

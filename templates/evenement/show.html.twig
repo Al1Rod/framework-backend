@@ -1,0 +1,51 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ evenement.titre }}{% endblock %}
+
+{% block body %}
+    <p><a href="{{ path('app_home') }}">{{ 'evenement.retour'|trans }}</a></p>
+
+    {# Evenement titre + affiche #}
+    <h1>{{ evenement.titre }}</h1>
+    {% if evenement.affiche is not empty %}
+        <img src="{{ asset('uploads/affiches/' ~ evenement.affiche) }}" alt="{{ evenement.titre }}" width="300">
+    {% endif %}
+
+    {# Evenement infos #}
+    <p>
+        {{ 'evenement.date'|trans }} : {{ evenement.dateEvenement|date('d/m/Y H:i') }}<br>
+        {{ 'evenement.lieu'|trans }} : {{ evenement.lieu }}<br>
+        {{ 'evenement.prix'|trans }} : {{ evenement.prix }} €<br>
+        {{ 'evenement.categorie'|trans }} : {{ evenement.categorie.nom }}
+    </p>
+    <p>{{ evenement.description|nl2br }}</p>
+
+    {# Places restantes (ICU) ou evenement passe #}
+    {% if evenement.passe %}
+        <p><strong>{{ 'evenement.passe'|trans }}</strong></p>
+    {% else %}
+        <p><strong>{{ 'evenement.places_restantes'|trans({'places': evenement.placesRestantes}) }}</strong></p>
+
+        {# Reservation formulaire : connecte + places disponibles #}
+        {% if evenement.placesRestantes > 0 %}
+            {% if app.user %}
+                <h2>{{ 'reservation.reserver'|trans }}</h2>
+                {{ form_start(form, {'action': path('app_reservation_new', {id: evenement.id})}) }}
+                    {{ form_widget(form) }}
+                {{ form_end(form) }}
+            {% else %}
+                <p><a href="{{ path('app_login') }}">{{ 'reservation.connexion_requise'|trans }}</a></p>
+            {% endif %}
+        {% endif %}
+    {% endif %}
+
+    {# Actions admin : a activer quand les routes admin existeront
+    {% if is_granted('ROLE_ADMIN') %}
+        <a href="{{ path('app_admin_evenement_edit', {id: evenement.id}) }}">{{ 'evenement.modifier'|trans }}</a>
+        <form action="{{ path('app_admin_evenement_delete', {id: evenement.id}) }}" method="POST">
+            <input type="hidden" name="_token" value="{{ csrf_token('delete' ~ evenement.id) }}">
+            <input type="submit" value="{{ 'evenement.supprimer'|trans }}">
+        </form>
+    {% endif %}
+    #}
+{% endblock %}

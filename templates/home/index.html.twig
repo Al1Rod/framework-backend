@@ -4,4 +4,29 @@
 
 {% block body %}
     <h1>{{ 'home.titre'|trans }}</h1>
+
+    {# Filtre categorie #}
+    <p>
+        {{ 'filtre.titre'|trans }} :
+        {% if categorie %}
+            <a href="{{ path('app_home') }}">{{ 'filtre.toutes'|trans }}</a>
+        {% else %}
+            <strong>{{ 'filtre.toutes'|trans }}</strong>
+        {% endif %}
+        {% for c in categories %}
+            {% if categorie and categorie.id == c.id %}
+                <strong>{{ c.nom }}</strong>
+            {% else %}
+                <a href="{{ path('app_home', {categorie: c.id}) }}">{{ c.nom }}</a>
+            {% endif %}
+        {% endfor %}
+    </p>
+
+    {# Evenements liste #}
+    {% for evenement in evenements %}
+        {{ include('evenement/_carte.html.twig', {'evenement': evenement}) }}
+    {% else %}
+        {# Liste vide #}
+        <p>{{ 'evenement.aucun'|trans }}</p>
+    {% endfor %}
 {% endblock %}

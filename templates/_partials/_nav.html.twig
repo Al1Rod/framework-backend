@@ -4,6 +4,8 @@
 
     {% if is_granted('ROLE_USER') %}
         {# Liens utilisateur connecté #}
+        <a href="{{ path('app_reservation_index') }}">{{ 'nav.mes_reservations'|trans }}</a>
+        <a href="{{ path('app_compte') }}">{{ 'nav.mon_compte'|trans }}</a>
     {% endif %}
 
     {% if is_granted('ROLE_ADMIN') %}

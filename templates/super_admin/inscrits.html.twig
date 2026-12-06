@@ -1,0 +1,26 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'super_admin.inscrits.titre'|trans }}{% endblock %}
+
+{% block body %}
+    <h1>{{ 'super_admin.inscrits.titre'|trans }}</h1>
+
+    {% if utilisateurs is not empty %}
+        <table>
+            <tr>
+                <th>{{ 'super_admin.utilisateur'|trans }}</th>
+                <th>{{ 'form.compte.email'|trans }}</th>
+                <th>{{ 'super_admin.inscrits.heure'|trans }}</th>
+            </tr>
+            {% for utilisateur in utilisateurs %}
+                <tr>
+                    <td>{{ utilisateur.prenom }} {{ utilisateur.nom }}</td>
+                    <td>{{ utilisateur.email }}</td>
+                    <td>{{ utilisateur.dateInscription|date('H:i') }}</td>
+                </tr>
+            {% endfor %}
+        </table>
+    {% else %}
+        <p>{{ 'super_admin.inscrits.aucun'|trans }}</p>
+    {% endif %}
+{% endblock %}

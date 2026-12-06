@@ -1,0 +1,37 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'super_admin.reservations.titre'|trans({'titre': evenement.titre}) }}{% endblock %}
+
+{% block body %}
+    <h1>{{ 'super_admin.reservations.titre'|trans({'titre': evenement.titre}) }}</h1>
+
+    <p>
+        {{ 'form.evenement.date'|trans }} : {{ evenement.dateEvenement|date('d/m/Y H:i') }}<br>
+        {{ 'evenement.places_restantes'|trans({'places': evenement.placesRestantes}) }} ({{ 'super_admin.reservations.sur'|trans({'total': evenement.nbPlaces}) }})
+    </p>
+
+    {% if reservations is not empty %}
+        <table>
+            <tr>
+                <th>{{ 'super_admin.utilisateur'|trans }}</th>
+                <th>{{ 'form.compte.email'|trans }}</th>
+                <th>{{ 'reservation.places'|trans }}</th>
+                <th>{{ 'reservation.date'|trans }}</th>
+                <th>{{ 'reservation.etat'|trans }}</th>
+            </tr>
+            {% for reservation in reservations %}
+                <tr>
+                    <td>{{ reservation.utilisateur.prenom }} {{ reservation.utilisateur.nom }}</td>
+                    <td>{{ reservation.utilisateur.email }}</td>
+                    <td>{{ reservation.nbPlaces }}</td>
+                    <td>{{ reservation.dateReservation|date('d/m/Y H:i') }}</td>
+                    <td>{{ reservation.etat ? 'reservation.active'|trans : 'reservation.annulee'|trans }}</td>
+                </tr>
+            {% endfor %}
+        </table>
+    {% else %}
+        <p>{{ 'super_admin.reservations.aucune'|trans }}</p>
+    {% endif %}
+
+    <p><a href="{{ path('app_super_admin_complets') }}">{{ 'super_admin.complets.titre'|trans }}</a></p>
+{% endblock %}

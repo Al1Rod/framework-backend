@@ -33,4 +33,16 @@ class EvenementRepository extends ServiceEntityRepository
 
         return $query->getQuery()->getResult();
     }
+
+    // Evenements complets : somme des places reservees (reservations actives) >= places totales
+    public function findComplets(): array
+    {
+        return $this->createQueryBuilder('e')
+            ->join('e.reservations', 'r', 'WITH', 'r.etat = true')
+            ->groupBy('e.id')
+            ->having('SUM(r.nbPlaces) >= e.nbPlaces')
+            ->orderBy('e.dateEvenement', 'ASC')
+            ->getQuery()
+            ->getResult();
+    }
 }

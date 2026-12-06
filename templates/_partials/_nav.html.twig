@@ -10,10 +10,14 @@
 
     {% if is_granted('ROLE_ADMIN') %}
         {# Liens administration #}
+        <a href="{{ path('app_admin_evenement_index') }}">{{ 'nav.admin_evenements'|trans }}</a>
+        <a href="{{ path('app_admin_categorie_index') }}">{{ 'nav.admin_categories'|trans }}</a>
     {% endif %}
 
     {% if is_granted('ROLE_SUPER_ADMIN') %}
         {# Liens super administration #}
+        <a href="{{ path('app_super_admin_complets') }}">{{ 'nav.super_admin_complets'|trans }}</a>
+        <a href="{{ path('app_super_admin_inscrits') }}">{{ 'nav.super_admin_inscrits'|trans }}</a>
     {% endif %}
 
     |

@@ -15,4 +15,15 @@ class UtilisateurRepository extends ServiceEntityRepository
     {
         parent::__construct($registry, Utilisateur::class);
     }
+
+    // Utilisateurs inscrits depuis aujourd'hui 00:00, du plus recent au plus ancien
+    public function findInscritsAujourdhui(): array
+    {
+        return $this->createQueryBuilder('u')
+            ->andWhere('u.dateInscription >= :debutJournee')
+            ->setParameter('debutJournee', new \DateTimeImmutable('today'))
+            ->orderBy('u.dateInscription', 'DESC')
+            ->getQuery()
+            ->getResult();
+    }
 }

@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'admin.categorie.modifier'|trans }}{% endblock %}
+
+{% block body %}
+    <h1>{{ 'admin.categorie.modifier'|trans }}</h1>
+
+    {{ form(form) }}
+
+    {{ include('admin/categorie/_delete_form.html.twig') }}
+
+    <p><a href="{{ path('app_admin_categorie_index') }}">{{ 'admin.retour_liste'|trans }}</a></p>
+{% endblock %}

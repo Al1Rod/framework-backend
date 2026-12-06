@@ -101,3 +101,72 @@ compte:
 'form.compte.enregistrer': 'Enregistrer'
 'flash.compte_ok': 'Vos informations ont été mises à jour.'
 'flash.compte_erreur': 'Le formulaire contient des erreurs.'
+
+# --- Partie C ---
+
+admin:
+    modifier: 'Modifier'
+    supprimer: 'Supprimer'
+    confirmer_suppression: 'Confirmer la suppression ?'
+    retour_liste: 'Retour à la liste'
+    categorie:
+        titre: 'Catégories'
+        ajouter: 'Ajouter une catégorie'
+        nouvelle: 'Nouvelle catégorie'
+        modifier: 'Modifier la catégorie'
+        nom: 'Nom'
+        nb_evenements: "Nombre d'événements"
+        aucune: 'Aucune catégorie.'
+    evenement:
+        titre: 'Événements'
+        ajouter: 'Ajouter un événement'
+        nouveau: 'Nouvel événement'
+        modifier: "Modifier l'événement"
+        places: 'Places restantes / total'
+        aucun: 'Aucun événement.'
+        affiche_actuelle: 'Affiche actuelle'
+
+# Cles form, flash et nav a plat : ces blocs existent deja plus haut
+'nav.admin_categories': 'Catégories'
+'form.categorie.nom': 'Nom'
+'form.categorie.enregistrer': 'Enregistrer'
+'flash.categorie_ajoutee': 'La catégorie a été ajoutée.'
+'flash.categorie_modifiee': 'La catégorie a été modifiée.'
+'flash.categorie_supprimee': 'La catégorie a été supprimée.'
+'flash.categorie_non_vide': 'Impossible de supprimer une catégorie qui contient des événements.'
+'flash.categorie_erreur': 'Le formulaire contient des erreurs.'
+'flash.categorie_csrf': 'Jeton de sécurité invalide, veuillez réessayer.'
+'nav.admin_evenements': 'Gérer les événements'
+'form.evenement.titre': 'Titre'
+'form.evenement.description': 'Description'
+'form.evenement.date': 'Date et heure'
+'form.evenement.lieu': 'Lieu'
+'form.evenement.nb_places': 'Nombre de places'
+'form.evenement.prix': 'Prix (€)'
+'form.evenement.categorie': 'Catégorie'
+'form.evenement.choisir_categorie': 'Choisir une catégorie'
+'form.evenement.enregistrer': 'Enregistrer'
+'flash.evenement_ajoute': "L'événement a été ajouté."
+'flash.evenement_modifie': "L'événement a été modifié."
+'flash.evenement_supprime': "L'événement a été supprimé."
+'flash.evenement_erreur': 'Le formulaire contient des erreurs.'
+'flash.evenement_csrf': 'Jeton de sécurité invalide, veuillez réessayer.'
+'form.evenement.affiche': 'Affiche (JPEG, PNG ou WebP, 2 Mo max)'
+'flash.evenement_upload_erreur': "L'affiche n'a pas pu être enregistrée."
+'nav.super_admin_complets': 'Événements complets'
+'nav.super_admin_inscrits': "Inscrits aujourd'hui"
+
+super_admin:
+    utilisateur: 'Utilisateur'
+    voir_reservations: 'Voir les réservations'
+    complets:
+        titre: 'Événements complets'
+        aucun: "Aucun événement n'est complet."
+    reservations:
+        titre: 'Réservations : {titre}'
+        sur: 'sur {total}'
+        aucune: 'Aucune réservation pour cet événement.'
+    inscrits:
+        titre: "Inscrits aujourd'hui"
+        heure: "Heure d'inscription"
+        aucun: "Personne ne s'est inscrit aujourd'hui."

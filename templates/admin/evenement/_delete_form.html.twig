@@ -1,0 +1,5 @@
+{# Suppression en POST avec jeton CSRF, confirmation avant envoi #}
+<form method="post" action="{{ path('app_admin_evenement_delete', {id: evenement.id}) }}" onsubmit="return confirm('{{ 'admin.confirmer_suppression'|trans|e('js') }}');" style="display:inline">
+    <input type="hidden" name="_token" value="{{ csrf_token('delete' ~ evenement.id) }}">
+    <button>{{ 'admin.supprimer'|trans }}</button>
+</form>

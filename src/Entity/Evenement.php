@@ -111,7 +111,8 @@ class Evenement
         return $this->dateEvenement;
     }
 
-    public function setDateEvenement(\DateTimeImmutable $dateEvenement): static
+    // Setters nullables : un champ vide du formulaire donne une erreur de validation, pas une 500
+    public function setDateEvenement(?\DateTimeImmutable $dateEvenement): static
     {
         $this->dateEvenement = $dateEvenement;
 
@@ -135,7 +136,7 @@ class Evenement
         return $this->nbPlaces;
     }
 
-    public function setNbPlaces(int $nbPlaces): static
+    public function setNbPlaces(?int $nbPlaces): static
     {
         $this->nbPlaces = $nbPlaces;
 
@@ -147,7 +148,7 @@ class Evenement
         return $this->prix;
     }
 
-    public function setPrix(string $prix): static
+    public function setPrix(?string $prix): static
     {
         $this->prix = $prix;
 
@@ -227,5 +228,17 @@ class Evenement
     public function isPasse(): bool
     {
         return $this->dateEvenement < new \DateTimeImmutable();
+    }
+
+    // Apres suppression en base : le fichier de l'affiche est supprime du disque
+    #[ORM\PostRemove]
+    public function supprimerAffiche(): void
+    {
+        if ($this->affiche) {
+            $chemin = __DIR__ . '/../../public/uploads/affiches/' . $this->affiche;
+            if (file_exists($chemin)) {
+                unlink($chemin);
+            }
+        }
     }
 }

@@ -2,3 +2,7 @@
 form:
     utilisateur:
         mots_de_passe_differents: 'The two passwords do not match.'
+
+# --- Partie C ---
+# Flat key: the form block already exists above
+'form.evenement.affiche_invalide': 'The poster must be a JPEG, PNG or WebP image.'

@@ -101,3 +101,72 @@ compte:
 'form.compte.enregistrer': 'Save'
 'flash.compte_ok': 'Your details have been updated.'
 'flash.compte_erreur': 'The form contains errors.'
+
+# --- Partie C ---
+
+admin:
+    modifier: 'Edit'
+    supprimer: 'Delete'
+    confirmer_suppression: 'Confirm deletion?'
+    retour_liste: 'Back to the list'
+    categorie:
+        titre: 'Categories'
+        ajouter: 'Add a category'
+        nouvelle: 'New category'
+        modifier: 'Edit category'
+        nom: 'Name'
+        nb_evenements: 'Number of events'
+        aucune: 'No category.'
+    evenement:
+        titre: 'Events'
+        ajouter: 'Add an event'
+        nouveau: 'New event'
+        modifier: 'Edit event'
+        places: 'Seats left / total'
+        aucun: 'No event.'
+        affiche_actuelle: 'Current poster'
+
+# Flat form, flash and nav keys: these blocks already exist above
+'nav.admin_categories': 'Categories'
+'form.categorie.nom': 'Name'
+'form.categorie.enregistrer': 'Save'
+'flash.categorie_ajoutee': 'The category has been added.'
+'flash.categorie_modifiee': 'The category has been updated.'
+'flash.categorie_supprimee': 'The category has been deleted.'
+'flash.categorie_non_vide': 'A category that contains events cannot be deleted.'
+'flash.categorie_erreur': 'The form contains errors.'
+'flash.categorie_csrf': 'Invalid security token, please try again.'
+'nav.admin_evenements': 'Manage events'
+'form.evenement.titre': 'Title'
+'form.evenement.description': 'Description'
+'form.evenement.date': 'Date and time'
+'form.evenement.lieu': 'Venue'
+'form.evenement.nb_places': 'Number of seats'
+'form.evenement.prix': 'Price (€)'
+'form.evenement.categorie': 'Category'
+'form.evenement.choisir_categorie': 'Choose a category'
+'form.evenement.enregistrer': 'Save'
+'flash.evenement_ajoute': 'The event has been added.'
+'flash.evenement_modifie': 'The event has been updated.'
+'flash.evenement_supprime': 'The event has been deleted.'
+'flash.evenement_erreur': 'The form contains errors.'
+'flash.evenement_csrf': 'Invalid security token, please try again.'
+'form.evenement.affiche': 'Poster (JPEG, PNG or WebP, 2 MB max)'
+'flash.evenement_upload_erreur': 'The poster could not be saved.'
+'nav.super_admin_complets': 'Sold-out events'
+'nav.super_admin_inscrits': 'Registered today'
+
+super_admin:
+    utilisateur: 'User'
+    voir_reservations: 'View bookings'
+    complets:
+        titre: 'Sold-out events'
+        aucun: 'No event is sold out.'
+    reservations:
+        titre: 'Bookings: {titre}'
+        sur: 'out of {total}'
+        aucune: 'No booking for this event.'
+    inscrits:
+        titre: 'Registered today'
+        heure: 'Registration time'
+        aucun: 'Nobody registered today.'

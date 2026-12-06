@@ -117,6 +117,13 @@ admin:
         nom: 'Nom'
         nb_evenements: "Nombre d'événements"
         aucune: 'Aucune catégorie.'
+    evenement:
+        titre: 'Événements'
+        ajouter: 'Ajouter un événement'
+        nouveau: 'Nouvel événement'
+        modifier: "Modifier l'événement"
+        places: 'Places restantes / total'
+        aucun: 'Aucun événement.'
 
 # Cles form, flash et nav a plat : ces blocs existent deja plus haut
 'nav.admin_categories': 'Catégories'
@@ -128,3 +135,18 @@ admin:
 'flash.categorie_non_vide': 'Impossible de supprimer une catégorie qui contient des événements.'
 'flash.categorie_erreur': 'Le formulaire contient des erreurs.'
 'flash.categorie_csrf': 'Jeton de sécurité invalide, veuillez réessayer.'
+'nav.admin_evenements': 'Gérer les événements'
+'form.evenement.titre': 'Titre'
+'form.evenement.description': 'Description'
+'form.evenement.date': 'Date et heure'
+'form.evenement.lieu': 'Lieu'
+'form.evenement.nb_places': 'Nombre de places'
+'form.evenement.prix': 'Prix (€)'
+'form.evenement.categorie': 'Catégorie'
+'form.evenement.choisir_categorie': 'Choisir une catégorie'
+'form.evenement.enregistrer': 'Enregistrer'
+'flash.evenement_ajoute': "L'événement a été ajouté."
+'flash.evenement_modifie': "L'événement a été modifié."
+'flash.evenement_supprime': "L'événement a été supprimé."
+'flash.evenement_erreur': 'Le formulaire contient des erreurs.'
+'flash.evenement_csrf': 'Jeton de sécurité invalide, veuillez réessayer.'

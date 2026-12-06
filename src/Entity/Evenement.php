@@ -229,4 +229,16 @@ class Evenement
     {
         return $this->dateEvenement < new \DateTimeImmutable();
     }
+
+    // Apres suppression en base : le fichier de l'affiche est supprime du disque
+    #[ORM\PostRemove]
+    public function supprimerAffiche(): void
+    {
+        if ($this->affiche) {
+            $chemin = __DIR__ . '/../../public/uploads/affiches/' . $this->affiche;
+            if (file_exists($chemin)) {
+                unlink($chemin);
+            }
+        }
+    }
 }

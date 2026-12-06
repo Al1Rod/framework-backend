@@ -101,3 +101,30 @@ compte:
 'form.compte.enregistrer': 'Save'
 'flash.compte_ok': 'Your details have been updated.'
 'flash.compte_erreur': 'The form contains errors.'
+
+# --- Partie C ---
+
+admin:
+    modifier: 'Edit'
+    supprimer: 'Delete'
+    confirmer_suppression: 'Confirm deletion?'
+    retour_liste: 'Back to the list'
+    categorie:
+        titre: 'Categories'
+        ajouter: 'Add a category'
+        nouvelle: 'New category'
+        modifier: 'Edit category'
+        nom: 'Name'
+        nb_evenements: 'Number of events'
+        aucune: 'No category.'
+
+# Flat form, flash and nav keys: these blocks already exist above
+'nav.admin_categories': 'Categories'
+'form.categorie.nom': 'Name'
+'form.categorie.enregistrer': 'Save'
+'flash.categorie_ajoutee': 'The category has been added.'
+'flash.categorie_modifiee': 'The category has been updated.'
+'flash.categorie_supprimee': 'The category has been deleted.'
+'flash.categorie_non_vide': 'A category that contains events cannot be deleted.'
+'flash.categorie_erreur': 'The form contains errors.'
+'flash.categorie_csrf': 'Invalid security token, please try again.'

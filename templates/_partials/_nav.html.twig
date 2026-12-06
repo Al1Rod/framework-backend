@@ -10,6 +10,7 @@
 
     {% if is_granted('ROLE_ADMIN') %}
         {# Liens administration #}
+        <a href="{{ path('app_admin_categorie_index') }}">{{ 'nav.admin_categories'|trans }}</a>
     {% endif %}
 
     {% if is_granted('ROLE_SUPER_ADMIN') %}

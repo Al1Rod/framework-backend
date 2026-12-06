@@ -1,0 +1,31 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'admin.categorie.titre'|trans }}{% endblock %}
+
+{% block body %}
+    <h1>{{ 'admin.categorie.titre'|trans }}</h1>
+
+    <p><a href="{{ path('app_admin_categorie_new') }}">{{ 'admin.categorie.ajouter'|trans }}</a></p>
+
+    {% if categories is not empty %}
+        <table>
+            <tr>
+                <th>{{ 'admin.categorie.nom'|trans }}</th>
+                <th>{{ 'admin.categorie.nb_evenements'|trans }}</th>
+                <th></th>
+            </tr>
+            {% for categorie in categories %}
+                <tr>
+                    <td>{{ categorie.nom }}</td>
+                    <td>{{ categorie.evenements|length }}</td>
+                    <td>
+                        <a href="{{ path('app_admin_categorie_edit', {id: categorie.id}) }}">{{ 'admin.modifier'|trans }}</a>
+                        {{ include('admin/categorie/_delete_form.html.twig') }}
+                    </td>
+                </tr>
+            {% endfor %}
+        </table>
+    {% else %}
+        <p>{{ 'admin.categorie.aucune'|trans }}</p>
+    {% endif %}
+{% endblock %}

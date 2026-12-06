@@ -101,3 +101,30 @@ compte:
 'form.compte.enregistrer': 'Enregistrer'
 'flash.compte_ok': 'Vos informations ont été mises à jour.'
 'flash.compte_erreur': 'Le formulaire contient des erreurs.'
+
+# --- Partie C ---
+
+admin:
+    modifier: 'Modifier'
+    supprimer: 'Supprimer'
+    confirmer_suppression: 'Confirmer la suppression ?'
+    retour_liste: 'Retour à la liste'
+    categorie:
+        titre: 'Catégories'
+        ajouter: 'Ajouter une catégorie'
+        nouvelle: 'Nouvelle catégorie'
+        modifier: 'Modifier la catégorie'
+        nom: 'Nom'
+        nb_evenements: "Nombre d'événements"
+        aucune: 'Aucune catégorie.'
+
+# Cles form, flash et nav a plat : ces blocs existent deja plus haut
+'nav.admin_categories': 'Catégories'
+'form.categorie.nom': 'Nom'
+'form.categorie.enregistrer': 'Enregistrer'
+'flash.categorie_ajoutee': 'La catégorie a été ajoutée.'
+'flash.categorie_modifiee': 'La catégorie a été modifiée.'
+'flash.categorie_supprimee': 'La catégorie a été supprimée.'
+'flash.categorie_non_vide': 'Impossible de supprimer une catégorie qui contient des événements.'
+'flash.categorie_erreur': 'Le formulaire contient des erreurs.'
+'flash.categorie_csrf': 'Jeton de sécurité invalide, veuillez réessayer.'

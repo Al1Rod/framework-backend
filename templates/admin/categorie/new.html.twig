@@ -1,0 +1,11 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'admin.categorie.nouvelle'|trans }}{% endblock %}
+
+{% block body %}
+    <h1>{{ 'admin.categorie.nouvelle'|trans }}</h1>
+
+    {{ form(form) }}
+
+    <p><a href="{{ path('app_admin_categorie_index') }}">{{ 'admin.retour_liste'|trans }}</a></p>
+{% endblock %}
